@@ -59,7 +59,4 @@ pytest
 ## Satellite rainfall notebook
 
 `notebooks/satellite_rainfall_validation.ipynb` compares CMORPH satellite rainfall with rain gauges and corrects its bias. Install its packages with `pip install -r notebooks/requirements.txt`. The input files are not included.
-
-It is adapted by Mutua Eli from a course notebook by Dr. Claudia Bertini (IHE Delft, Module 218, Flood modelling I). The MIT licence of this repository does not apply to it.
-
 The MIT licence of this repository does not apply to this notebook.
