@@ -1,6 +1,6 @@
 # Multi-Criteria Decision-Making (MCDM) Dashboard
 
-[![CI](https://github.com/Eli-M-tech/MCDM-dashboard/actions/workflows/ci.yml/badge.svg)](https://github.com/Eli-M-tech/MCDM-dashboard/actions/workflows/ci.yml)
+[![CI](https://github.com/Mutua-Eli/MCDM-dashboard/actions/workflows/ci.yml/badge.svg)](https://github.com/Mutua-Eli/MCDM-dashboard/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![Python 3.12](https://img.shields.io/badge/python-3.12-blue.svg)
 
@@ -11,7 +11,7 @@ Choosing between project alternatives usually means trading cost against environ
 ## Quick start
 
 ```bash
-git clone https://github.com/Eli-M-tech/MCDM-dashboard.git
+git clone https://github.com/Mutua-Eli/MCDM-dashboard.git
 cd MCDM-dashboard
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
