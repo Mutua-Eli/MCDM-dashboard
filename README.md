@@ -1,4 +1,4 @@
-# MCDM dashboard
+# Multi-Criteria Decision-Making (MCDM) Dashboard
 
 [![CI](https://github.com/Eli-M-tech/mcdm-streamlit-dashboard-Mutua/actions/workflows/ci.yml/badge.svg)](https://github.com/Eli-M-tech/mcdm-streamlit-dashboard-Mutua/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
@@ -38,7 +38,7 @@ TOPSIS, SAW (also called the weighted sum model), MABAC and ARAS, computed with 
 - SAW and ARAS need positive numbers. A criterion with zero or negative values is shifted slightly above zero for these two methods, and the app says so.
 - A criterion that is the same for every alternative is ignored.
 
-## Structure
+## Repository structure
 
 ```text
 ├── app.py                      Streamlit page

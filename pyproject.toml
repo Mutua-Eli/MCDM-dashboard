@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "mcdm-dashboard"
 version = "1.0.0"
-description = "Streamlit dashboard comparing multi-criteria decision-making methods"
+description = "Streamlit dashboard that ranks alternatives with TOPSIS, SAW, MABAC and ARAS"
 readme = "README.md"
 requires-python = ">=3.11"
 license = { file = "LICENSE" }

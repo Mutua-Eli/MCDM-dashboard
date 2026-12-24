@@ -20,9 +20,9 @@ from mcdm_dashboard.core import (  # noqa: E402
 )
 
 st.set_page_config(page_title="MCDM Dashboard", layout="wide")
-st.title("Multi-Criteria Decision Making (MCDM) Dashboard")
+st.title("Multi-Criteria Decision-Making (MCDM) Dashboard")
 
-st.sidebar.header("1. Upload or edit data")
+st.sidebar.header("1. Data")
 uploaded = st.sidebar.file_uploader("Upload CSV", type=["csv"], help="Comma or semicolon separated.")
 try:
     table = read_matrix(uploaded) if uploaded is not None else DEFAULT_MATRIX
