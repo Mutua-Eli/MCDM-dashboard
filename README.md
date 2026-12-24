@@ -46,7 +46,7 @@ TOPSIS, SAW (also called the weighted sum model), MABAC and ARAS, computed with 
 ├── src/mcdm_dashboard/core.py  reading, checking and scoring
 ├── data/sample/                two example matrices
 ├── tests/                      scoring tests and headless runs of the app
-└── notebooks/course_material/  rain gauge and satellite rainfall exercise
+└── notebooks/                  satellite rainfall validation
 ```
 
 ## Tests
@@ -56,6 +56,8 @@ pip install -e ".[dev]"
 pytest
 ```
 
-## Course notebook
+## Satellite rainfall notebook
 
-`notebooks/course_material/rain_gauges_vs_cmorph.ipynb` compares CMORPH satellite rainfall with rain gauges. It is teaching material by Dr. Claudia Bertini (IHE Delft, Module 218, Flood modelling I), with small changes so that it also runs outside Colab. Its data files are not included, and the MIT licence of this repository does not apply to it.
+`notebooks/satellite_rainfall_validation.ipynb` compares CMORPH satellite rainfall with rain gauges and corrects its bias. Install its packages with `pip install -r notebooks/requirements.txt`. The input files are not included.
+
+It is adapted by Mutua Eli from a course notebook by Dr. Claudia Bertini (IHE Delft, Module 218, Flood modelling I). The MIT licence of this repository does not apply to it.
