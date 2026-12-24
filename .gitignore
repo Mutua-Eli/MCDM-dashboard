@@ -28,3 +28,6 @@ Thumbs.db
 input_data/
 output_data/
 output_data.zip
+
+# Local tool settings
+.claude/
